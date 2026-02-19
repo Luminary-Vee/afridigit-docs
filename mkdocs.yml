@@ -2,8 +2,8 @@ site_name: Afridigit Solutions Documentation
 site_description: Enterprise-grade technology solutions, training, and talent development
 site_author: Afridigit Solutions
 site_url: https://www.afridigits.com
-repo_url: https://github.com/Afridigit-Solutions/afridigit-docs
-repo_name: GitHub
+repo_url: https://github.com/Luminary-Vee/afridigit-docs
+repo_name: Afridigit Solutions
 edit_uri: edit/main/docs/
 
 nav:
