@@ -1,0 +1,63 @@
+site_name: Afridigit Solutions Documentation
+site_description: Enterprise-grade technology solutions, training, and talent development
+site_author: Afridigit Solutions
+site_url: https://www.afridigits.com
+repo_url: https://github.com/Afridigit-Solutions/afridigit-docs
+repo_name: GitHub
+edit_uri: edit/main/docs/
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Services:
+      - Cloud Engineering: services/cloud-engineering.md
+      - DevOps: services/devops.md
+      - Security: services/security.md
+      - Observability: services/observability.md
+      - Talent Development: services/talent-development.md
+  - Delivery:
+      - Engagement Model: delivery/engagement-model.md
+      - Project Lifecycle: delivery/project-lifecycle.md
+      - Governance: delivery/governance.md
+      - Quality Standards: delivery/quality-standards.md
+  - Architecture:
+      - Design Principles: architecture/design-principles.md
+      - Infrastructure as Code: architecture/infrastructure-as-code.md
+      - CI/CD: architecture/ci-cd.md
+      - Reliability: architecture/reliability.md
+  - Security:
+      - Security Framework: security/security-framework.md
+      - Compliance: security/compliance.md
+      - Risk Management: security/risk-management.md
+  - Training:
+      - Programs: training/programs.md
+      - Certifications: training/certifications.md
+      - Internship Model: training/internship-model.md
+
+theme:
+  name: material
+  palette:
+    primary: 'indigo'
+    accent: 'indigo'
+  font:
+    text: 'Roboto'
+    code: 'Roboto Mono'
+
+extra_css:
+  - css/custom.css
+
+extra_javascript:
+  - js/custom.js
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - footnotes
+  - codehilite:
+      guess_lang: false
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.betterem
+  - pymdownx.tasklist
+  - tables
